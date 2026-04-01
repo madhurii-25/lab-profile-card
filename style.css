@@ -1,0 +1,116 @@
+body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+        }
+
+        /* Card */
+        .card {
+            width: 550px;
+            margin: 80px auto;
+            padding: 25px;
+            border-radius: 25px;
+
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+            background: linear-gradient(135deg, #d4145a, #7d93b7);
+
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        /* Hover effect */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Image */
+        .image-section img {
+            width: 150px;
+            height: 150px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        /* Info */
+        .info-section {
+            flex: 1;
+            text-align: left;
+            color: rgba(5, 11, 15, 0.913);
+        }
+
+        .info-section h2 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .info-section p {
+            margin: 8px 0;
+            font-size: 15px;
+        }
+
+        /* Input */
+        input {
+            padding: 10px;
+            width: 95%;
+            border-radius: 8px;
+            border: none;
+            margin-top: 12px;
+            background: rgba(255,255,255,0.9);
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 14px;
+            margin-top: 10px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 8px;
+            background: white;
+            color: #333;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #eee;
+            transform: scale(1.05);
+        }
+
+        /* Views */
+        #views {
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .card {
+                flex-direction: column;
+                width: 90%;
+                text-align: center;
+            }
+
+            .info-section {
+                text-align: center;
+            }
+        }
+        #hobby {
+        margin-top: 12px;
+        }
+
+        .hobby-badge {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.9);
+        color: #333;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 500;
+        margin-top: 5px;
+        }
